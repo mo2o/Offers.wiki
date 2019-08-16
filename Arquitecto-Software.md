@@ -40,4 +40,7 @@ Desearíamos que nuestro **Arquitecto Java**, se responsabilizase de:
 - Contrato indefinido.  
 - Salario (40-60K).
 
+## Deseo conoceros!
+Nuestros compañeros de Talento y en particular aida.alvarez@mo2o.com te atenderá con el fin de resolver cualquier duda. Tambien puedes contactar con nosotros en recruiting@mo2o.com.
+
 ![Foto O2O](https://github.com/mo2o/Offers/blob/master/O2o-Mobile-Retoque.jpg)
