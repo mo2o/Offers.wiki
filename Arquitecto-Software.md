@@ -2,7 +2,7 @@
 
 En **O2O**, creamos apps que seguramente tengas en tu dispositivo, por lo que cualquier evolutivo que realizamos tiene una gran repercusión y audiencia. Disfrutamos de la programación y deseamos poder contar con compañeros que nos ayuden a mejorar y que posean las mismas inquietudes que nosotros.
 
-Queremos incorporar a un Arquitecto Java, que pueda ayudarnos a mejorar.
+Queremos incorporar a un Arquitecto Java, que pueda ayudarnos a mejorar 💪.
 
 [![Everything Is AWESOME](https://github.com/mo2o/Offers/blob/master/video.JPG)](https://www.youtube.com/watch?v=eLbJLYpC700 "Everything Is AWESOME")
 
@@ -39,3 +39,5 @@ Desearíamos que nuestro **Arquitecto Java**, se responsabilizase de:
 - Horario flexible. Por supuesto salimos a las 15 horas lo viernes.  
 - Contrato indefinido.  
 - Salario (40-60K).
+
+
