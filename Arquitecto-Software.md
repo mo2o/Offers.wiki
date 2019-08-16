@@ -40,4 +40,4 @@ Desearíamos que nuestro **Arquitecto Java**, se responsabilizase de:
 - Contrato indefinido.  
 - Salario (40-60K).
 
-
+![Foto O2O](https://github.com/mo2o/Offers/blob/master/O2o-Mobile-Retoque.jpg)
