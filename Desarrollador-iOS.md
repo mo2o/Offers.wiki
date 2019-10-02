@@ -6,6 +6,7 @@ McDonald´s, Alsa, Carrefour, Melia, National Express, ONCE, Manchester City,...
 Deseamos poder incorporar a un **Desarrollador iOS**, que pueda ayudarnos a mejorar.
 
 No solo valoramos el conocimiento sino también las ganas de ayudar al compañero y permitirnos crecer como profesionales. Nuestro mayor valor es el ambiente y deseamos poder contar con compañeros que nos ayuden a mantenerlo.
+
 [![Everything Is AWESOME](https://github.com/mo2o/Offers/blob/master/video.JPG)](https://www.youtube.com/watch?v=eLbJLYpC700 "Everything Is AWESOME")
 
 Disfrutamos de la programación y deseamos poder contar con compañeros que nos ayuden a mejorar y que posean las mismas inquietudes que nosotros.
