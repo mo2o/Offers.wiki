@@ -35,4 +35,4 @@ Desearíamos que nuestro **Backend Developer** (hablamos ingles 😉), se respon
 - Oficina con grandes vistas en la zona de Chamartin.  
 - Horario flexible. Por supuesto salimos a las 15 horas lo viernes.  
 - Contrato indefinido.  
-- Salario acorde al mercado
+- Salario: 30K-36K.
