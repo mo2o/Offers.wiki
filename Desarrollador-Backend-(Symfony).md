@@ -32,7 +32,8 @@ Desearíamos que nuestro **Backend Developer** (hablamos ingles 😉), se respon
 ## Ofrecemos:
 - Ambiente de trabajo muy agradable. ¡Y tortilla! si deseas participar de nuestras tradiciones.  
 - Formación interna con workshops impartidos por tus compañeros sobre metodologías, arquitectura, calidad de código...
-- Oficina con grandes vistas en la zona de Chamartin.  
+- Oficina con grandes vistas en la zona de Chamartin. 
+- **TELETRABAJO**: 1 día a la semana  🚀 
 - Horario flexible. Por supuesto salimos a las 15 horas lo viernes.  
 - Contrato indefinido.  
 - Salario: 30K-36K.
