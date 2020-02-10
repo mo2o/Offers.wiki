@@ -21,7 +21,7 @@ Desearíamos que nuestro **Backend Developer** (hablamos ingles 😉), se respon
 - Ser buen compañero.
 
 # De ti esperamos
-- Al menos 3 años de experiencia con proyectos nativos, ya sean con Objective-C o con Swift (todos hemos tenido que aprender).  
+- Al menos 3 años de experiencia con PHP (Symfony / Laravel).  
 - Metodologías de desarrollo ágiles.  
 - Que hayas leido Clean Code de Robert C. Martin.  
 - Que sepas utilizar git (usamos git-flow como metodología).  
@@ -36,4 +36,4 @@ Desearíamos que nuestro **Backend Developer** (hablamos ingles 😉), se respon
 - **TELETRABAJO**: 1 día a la semana  🚀 
 - Horario flexible. Por supuesto salimos a las 15 horas lo viernes.  
 - Contrato indefinido.  
-- Salario: 30K-36K.
+- Salario: 28K-34K.
