@@ -4,7 +4,7 @@
 
 Somos apasionados de la programación y buscamos nuevos compañeros con las mismas inquietudes que nosotros. El equipo de desarrollo está conformado por otras 7 personas que disfrutan con su trabajo.
 
-Hemos elegido  **PHP**  como nuestro lenguaje de referencia y utilizamos Symfony4. Queremos que nuestros nuevos compañeros tengan interés por aprender, aportar conocimiento y se esfuercen en mejorar cada día. Además, queremos que sea alegre, buena gente y que no le importe preguntar si tiene dudas.
+Hemos elegido  **PHP**  como nuestro lenguaje de referencia y utilizamos Symfony5. Queremos que nuestros nuevos compañeros tengan interés por aprender, aportar conocimiento y se esfuercen en mejorar cada día. Además, queremos que sea alegre, buena gente y que no le importe preguntar si tiene dudas.
 
 No solo valoramos el conocimiento sino también las ganas de ayudar al compañero y permitirnos crecer como profesionales. Nuestro mayor valor es el ambiente y deseamos poder contar con compañeros que nos ayuden a mantenerlo.
 
@@ -21,19 +21,21 @@ Desearíamos que nuestro **Backend Developer** (hablamos ingles 😉), se respon
 - Ser buen compañero.
 
 # De ti esperamos
-- Al menos 3 años de experiencia con PHP (Symfony / Laravel).  
+- Al menos 4 años de experiencia con PHP (Symfony / Laravel).
+- Experiencia con Hexagonal.  
 - Metodologías de desarrollo ágiles.  
-- Que hayas leido Clean Code de Robert C. Martin.  
+- Que hayas leido Clean Code de Robert C. Martin. 
 - Que sepas utilizar git (usamos git-flow como metodología).  
 - Que desees trabajar con PhpStorm.
 - Patrones de diseño.
 - Todo suma: TDD, design patterns, clean code, conocimientos de lenguajes de bajo nivel, cuenta de GitHub con la que colabores con FOSS….
 
-## Ofrecemos:
-- Ambiente de trabajo muy agradable. ¡Y tortilla! si deseas participar de nuestras tradiciones.  
+## Ofrecemos: 
 - Formación interna con workshops impartidos por tus compañeros sobre metodologías, arquitectura, calidad de código...
-- Oficina con grandes vistas en la zona de Chamartin. 
-- **TELETRABAJO**: 1 día a la semana  🚀 
-- Horario flexible. Por supuesto salimos a las 15 horas lo viernes.  
+- Oficina con grandes vistas en la zona de Chamartin, si quieres acudir a la oficina y ver a Gemma 😉
+- **TELETRABAJO**: Todo el que quieras y necesites  🚀 
+- Horario flexible. Por supuesto salimos a las 15 horas lo viernes.
+- Jornada verano Julio-Agosto (no recuperamos las horas en invierno).
+- Plan de nomina flexible (Sodexo).  
 - Contrato indefinido.  
-- Salario: 28K-34K.
+- Salario: 30K-40K
